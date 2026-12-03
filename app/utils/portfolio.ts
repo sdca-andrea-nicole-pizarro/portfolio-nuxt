@@ -1,5 +1,9 @@
+// ---------------------------------------------------------------------------
+// The site's profile, navigation and social links live in this file.
+// Page content lives in its own file in this folder (about.ts, techStack.ts ...).
+// ---------------------------------------------------------------------------
 import type { Component } from 'vue'
-import { House, User, FolderKanban, Mail, GitBranch } from 'lucide-vue-next'
+import { House, User, Layers, Award, Mail, GitBranch } from 'lucide-vue-next'
 
 export const siteProfile = {
   name: 'Andrea Nicole Pizarro',
@@ -8,14 +12,10 @@ export const siteProfile = {
   title: 'Aspiring UI/UX Developer',
   tagline: 'Eager to Learn',
   school: 'St. Dominic College of Asia',
+  // Drop your photo at public/images/profile.jpg. Initials show until then.
   photo: '/images/profile.jpg',
   email: 'andreanicole.pizarro@sdca.edu.ph',
   github: 'https://github.com/sdca-andrea-nicole-pizarro',
-  bio: [
-    'I’m a student at St. Dominic College of Asia who likes turning ideas into interfaces people can actually use.',
-    'My coursework has taken me from Android apps with local databases to web systems and school-wide proposals, and each project has taught me something new about how people use software.',
-    'I’m still early in my journey, which is exactly why I say yes to new tools and new problems.',
-  ],
 }
 
 export type NavItem = { label: string; to: string; icon: Component }
@@ -23,7 +23,8 @@ export type NavItem = { label: string; to: string; icon: Component }
 export const siteNav: NavItem[] = [
   { label: 'Home', to: '/', icon: House },
   { label: 'About', to: '/about', icon: User },
-  { label: 'Projects', to: '/projects', icon: FolderKanban },
+  { label: 'Tech Stack', to: '/tech-stack', icon: Layers },
+  { label: 'Certificates', to: '/certificates', icon: Award },
   { label: 'Contact', to: '/contact', icon: Mail },
 ]
 

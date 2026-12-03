@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FolderKanban, Mail, Sparkles } from 'lucide-vue-next'
+import { User, Mail, Sparkles } from 'lucide-vue-next'
 
 const route = useRoute()
 const description =
-  'Andrea Nicole Pizarro is an aspiring UI/UX developer who is eager to learn. Browse her school projects, mobile apps and web systems.'
+  'Andrea Nicole Pizarro is an aspiring UI/UX developer who is eager to learn. See her tech stack, certificates and how to reach her.'
 
 // Page title
 useHead({
@@ -28,13 +28,12 @@ useSeoMeta(buildSeo({ title: 'Aspiring UI/UX Developer', description, path: rout
           <h1 class="text-4xl font-extrabold leading-tight sm:text-6xl">Hi, I’m {{ siteProfile.name }}.</h1>
           <p class="mt-4 text-xl font-medium text-accent">{{ siteProfile.title }}</p>
           <p class="mt-3 text-lg text-base-content/80">
-            I’m a student at {{ siteProfile.school }} who builds school projects from Android apps to web systems,
-            and I’m always learning the next tool.
+            I’m a student at {{ siteProfile.school }}, and I’m always learning the next tool.
           </p>
           <div class="mt-6 flex flex-wrap gap-3">
-            <NuxtLink to="/projects" class="btn btn-primary gap-2">
-              <FolderKanban :size="20" aria-hidden="true" />
-              See my projects
+            <NuxtLink to="/about" class="btn btn-primary gap-2">
+              <User :size="20" aria-hidden="true" />
+              About me
             </NuxtLink>
             <NuxtLink to="/contact" class="btn btn-secondary gap-2">
               <Mail :size="20" aria-hidden="true" />
