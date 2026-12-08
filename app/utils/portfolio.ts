@@ -3,7 +3,7 @@
 // Page content lives in its own file in this folder (about.ts, techStack.ts ...).
 // ---------------------------------------------------------------------------
 import type { Component } from 'vue'
-import { House, User, Layers, Award, Mail, GitBranch } from 'lucide-vue-next'
+import { House, User, Layers, Award, Mail, GitBranch, Briefcase } from 'lucide-vue-next'
 
 export const siteProfile = {
   name: 'Andrea Nicole Pizarro',
@@ -16,6 +16,7 @@ export const siteProfile = {
   photo: '/images/profile.jpg',
   email: 'andreanicole.pizarro@sdca.edu.ph',
   github: 'https://github.com/sdca-andrea-nicole-pizarro',
+  linkedin: 'https://www.linkedin.com/in/andrea-nicole-pizarro-1a607a401/',
 }
 
 export type NavItem = { label: string; to: string; icon: Component }
@@ -33,4 +34,5 @@ export type SocialItem = { label: string; href: string; icon: Component; externa
 export const siteSocials: SocialItem[] = [
   { label: 'Email', href: `mailto:${siteProfile.email}`, icon: Mail, external: false },
   { label: 'GitHub', href: siteProfile.github, icon: GitBranch, external: true },
+  { label: 'LinkedIn', href: siteProfile.linkedin, icon: Briefcase, external: true },
 ]

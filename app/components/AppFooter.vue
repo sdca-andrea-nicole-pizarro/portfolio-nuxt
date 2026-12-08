@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Mail, GitBranch, Code } from 'lucide-vue-next'
+import { Mail, GitBranch, Briefcase, Code } from 'lucide-vue-next'
 
 const year = new Date().getFullYear()
 </script>
@@ -22,6 +22,12 @@ const year = new Date().getFullYear()
           <a :href="siteProfile.github" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm gap-2">
             <GitBranch :size="16" aria-hidden="true" />
             GitHub
+          </a>
+        </li>
+        <li>
+          <a :href="siteProfile.linkedin" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm gap-2">
+            <Briefcase :size="16" aria-hidden="true" />
+            LinkedIn
           </a>
         </li>
         <li>
