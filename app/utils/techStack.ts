@@ -27,10 +27,8 @@ export const techStack: TechItem[] = [
 
   // Libraries
   { name: 'Lucide', kind: 'Library', logo: '/images/tech-stack/lucide.svg' },
-  { name: 'Apache ECharts', kind: 'Library', logo: '/images/tech-stack/echarts.svg' },
 
   // Tools
-  { name: 'Android Studio', kind: 'Tool', logo: '/images/tech-stack/androidstudio-logo.png' },
   { name: 'VS Code', kind: 'Tool', logo: '/images/tech-stack/vs-code-logo.png' },
   { name: 'Git', kind: 'Tool', logo: '/images/tech-stack/git.svg' },
   { name: 'GitHub', kind: 'Tool', logo: '/images/tech-stack/github-logo.png' },

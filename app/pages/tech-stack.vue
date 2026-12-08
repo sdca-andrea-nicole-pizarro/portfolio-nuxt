@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Layers } from 'lucide-vue-next'
+import { Layers, ChartPie } from 'lucide-vue-next'
 
 const route = useRoute()
 const description =
@@ -44,5 +44,14 @@ const groups = techKinds.map((group) => ({
         </ul>
       </section>
     </div>
+
+    <!-- ECharts integration -->
+    <ContentCard title="Stack at a glance" :icon="ChartPie" class="mt-10">
+      <p class="text-base-content/80">
+        How many languages, frameworks, libraries and tools are listed above. The chart is drawn with Apache ECharts
+        from the same data as the cards.
+      </p>
+      <TechStackChart />
+    </ContentCard>
   </div>
 </template>
