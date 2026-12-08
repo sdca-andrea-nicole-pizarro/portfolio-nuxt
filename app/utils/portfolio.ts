@@ -3,7 +3,7 @@
 // Page content lives in its own file in this folder (about.ts, techStack.ts ...).
 // ---------------------------------------------------------------------------
 import type { Component } from 'vue'
-import { House, User, Layers, Award, Mail, GitBranch, Briefcase } from 'lucide-vue-next'
+import { House, User, Layers, Mail, GitBranch, Briefcase } from 'lucide-vue-next'
 
 export const siteProfile = {
   name: 'Andrea Nicole Pizarro',
@@ -25,7 +25,6 @@ export const siteNav: NavItem[] = [
   { label: 'Home', to: '/', icon: House },
   { label: 'About', to: '/about', icon: User },
   { label: 'Tech Stack', to: '/tech-stack', icon: Layers },
-  { label: 'Certificates', to: '/certificates', icon: Award },
   { label: 'Contact', to: '/contact', icon: Mail },
 ]
 
